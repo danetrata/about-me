@@ -6,7 +6,7 @@ Personal site of Daniel Etrata with a resume, projects, and blog. Built with
 
 ## Structure
 
-| Path                    | What it is                                          |
+| Path                    | Contents                                            |
 | ----------------------- | --------------------------------------------------- |
 | `src/pages/index.astro` | Resume (homepage)                                   |
 | `src/content/blog/`     | Blog posts, one Markdown file per post. Copy `_template.md` to start one. |
@@ -33,5 +33,5 @@ site and publishes it to GitHub Pages. The Pages source must be set to
 The site is served at the custom domain <https://danetrata.com/>. GitHub
 Pages reads the domain from `public/CNAME` and from the domain setting under
 Settings, then Pages. Internal links go through `src/utils/url.ts`, which
-prefixes each path with `import.meta.env.BASE_URL`, so the site can move back
-under a base path by setting `site` and `base` in `astro.config.mjs`.
+prefixes each path with `import.meta.env.BASE_URL`. To move the site back
+under a base path, set `site` and `base` in `astro.config.mjs`.
